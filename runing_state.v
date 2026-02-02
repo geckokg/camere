@@ -1,5 +1,5 @@
 `timescale 1ns / 1ps
-`include "state_define.v"
+`include "state_define.vh"
 /*
 suning状态
 */
